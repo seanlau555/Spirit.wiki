@@ -1,1 +1,0 @@
-Change editor to http://summernote.org/
